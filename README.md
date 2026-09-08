@@ -10,8 +10,7 @@
 
 ### About me
 
-I build projects at the intersection of software engineering, embedded systems, and machine learning. I'm into football, basketball, and cinema. From primary school through to high school I competed in school sports tournaments across football, basketball, athletics, handball, and gymnastics, and played korfball for the high school team.
-
+I build projects at the intersection of software engineering, embedded systems, and machine learning. 
 ---
 
 ### Tech
