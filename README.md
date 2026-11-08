@@ -1,7 +1,6 @@
 # Hi, I'm Gonçalo Sobral 👋
 
-🎓 Computer Engineering @ [ISCTE-IUL](https://www.iscte-iul.pt/) · avg 15.4/20
-🏎‍🟀 Building towards a career in motorsport and automotive technology
+🎓 Computer Engineering @ [ISCTE-IUL](https://www.iscte-iul.pt/)
 📍 Barreiro, Portugal
 
 📧 goncalosobral99@gmail.com · [Linkdin](https://www.linkedin.com/in/gonçalo-sobral-2b42a7313/)
