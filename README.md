@@ -1,15 +1,11 @@
-# Hi, I'm Gonçalo Sobral 👋
+# Hi, I'm Gonçalo Sobral
 
 🎓 Computer Engineering @ [ISCTE-IUL](https://www.iscte-iul.pt/)
 📍 Barreiro, Portugal
 
-📧 goncalosobral99@gmail.com · [Linkdin](https://www.linkedin.com/in/gonçalo-sobral-2b42a7313/)
+📧 goncalosobral99@gmail.com
 
----
 
-### About me
-
-I build projects at the intersection of software engineering, embedded systems, and machine learning. 
 ---
 
 ### Tech
@@ -55,7 +51,7 @@ Full-stack internal debrief tool for reviewing session data. React + Vite fronte
 ### Academic projects
 
 <details>
-<summary>BSc in Informatics Engineering @ ISCTE-IUL - coursework projects</summary>
+<summary>BSc in Computer Engineering @ ISCTE-IUL - coursework projects</summary>
 
 | Project | Description | Stack |
 |---|---|---|
